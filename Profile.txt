@@ -5,3 +5,9 @@ Gender: Male
 Age: 20
 Birthday: December 25 , 2003
 Contacts: 09998765432
+Birth Of Place: Afga
+Religion: Roman Catholic
+Father's Name: Dennis Cafe
+Occupation: Driver
+Mother's Name: Deloy Cafe
+Occupation: Housewife
